@@ -1,0 +1,23 @@
+EmployeeID,Name,Age,Salary,Department,Experience,Education,City
+101,John Smith,25,35000,IT,2,Bachelor,Vienna
+102,alice brown,28,$45000,hr,4,Master,Villach
+103,David,,52000,Finance,5,Bachelor,Graz
+104,Emma,150,42000,HR,3,Master,Vienna
+105,Robert,32,,it,7,High School,Villach
+106,Sophia,29,48000,Finance,5,Bachelor,Graz
+107,Michael,35,65000,IT,10,PhD,Vienna
+108,Olivia,26,38000, HR,2,Bachelor,Villach
+109,James,41,75000,finance,15,Master,Graz
+110,William,30,500000,IT,6,Master,Vienna
+111,Isabella,27,41000,HR,3,Bachelor,Villach
+112,Lucas,34,58000,IT,,Master,Graz
+113,Mia,,44000,Finance,4,Bachelor,Vienna
+114,Henry,45,80000,IT,20,PhD,Villach
+115,Amelia,31,"55,000",HR,7,Master,Graz
+116,Benjamin,24,32000,,1,High School,Vienna
+117,Charlotte,33,57000,Finance,8,,Villach
+118,Daniel,38,68000,IT,12,Master,Graz
+119,Evelyn,29,46000,hr,5,Bachelor, vienna
+120,Alexander,36,62000,Finance,11,Master,Villach
+101,John Smith,25,35000,IT,2,Bachelor,Vienna
+106,Sophia,29,48000,Finance,5,Bachelor,Graz
