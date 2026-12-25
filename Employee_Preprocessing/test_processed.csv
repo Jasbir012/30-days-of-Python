@@ -1,0 +1,5 @@
+numerical__Age,numerical__Salary,numerical__Experience,categorical__Department_FINANCE,categorical__Department_HR,categorical__Department_IT,categorical__City_Graz,categorical__City_Vienna,categorical__City_Villach
+-1.6453091665462531,-0.43689145418515135,-1.156810606700177,0.0,0.0,1.0,0.0,1.0,0.0
+1.114564274111978,-0.13256600852583747,1.0207152412060387,0.0,0.0,1.0,1.0,0.0,0.0
+-1.8576071235199634,-0.4645574037905435,-1.3745631914907988,1.0,0.0,0.0,0.0,1.0,0.0
+-1.0084152956251229,-0.34467162216717745,-0.721305437118934,0.0,1.0,0.0,0.0,0.0,1.0
